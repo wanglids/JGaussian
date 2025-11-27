@@ -1,0 +1,1 @@
+python 4dgs_trainer.py -s /root/autodl-tmp/dataset/dynerf/cook_spinach --expname "dynerf/cook_spinach" --configs scene_4dgs/arguments_4dgs/dynerf/cook_spinach.py

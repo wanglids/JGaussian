@@ -1,0 +1,1 @@
+python stgs_trainer.py -s /root/autodl-tmp/dataset/dynerf/cook_spinach --expname "dynerf/cook_spinach_new" --configs scene_stgs/arguments_stgs/dynerf/cook_spinach.py

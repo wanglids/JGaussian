@@ -1,0 +1,1 @@
+python render.py --model_path "output/dynerf/cook_spinach_new" --configs arguments/dynerf/cook_spinach.py --skip_train 
